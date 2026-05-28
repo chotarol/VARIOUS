@@ -1,0 +1,21 @@
+function reverseString(str) {
+  let result = '';
+  for (let i = str.length - 1; i >= 0; i--) {
+    result += str[i];
+  }
+  return result;
+}
+
+function countCharacters(str) {
+  return str.replace(/ /g, '').length;
+}
+
+// Prueba con 'murcielago'
+const input = 'murcielago';
+const output = reverseString(input);
+const count = countCharacters(input);
+
+console.log(`Original:  ${input}`);
+console.log(`Invertido: ${output}`);
+console.log(`Cantidad de caracteres (sin espacios): ${count}`);
+
